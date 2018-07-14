@@ -1,4 +1,4 @@
-# [Machine Theory of Mind](http://proceedings.mlr.press/v80/rabinowitz18a.html)
+##  [Machine Theory of Mind](http://proceedings.mlr.press/v80/rabinowitz18a.html)
 
 Neil Rabinowitz, Frank Perbet, Francis Song, Chiyuan Zhang, S. M. Ali Eslami, Matthew Botvinick ; Proceedings of the 35th International Conference on Machine Learning, PMLR 80:4215-4224, 2018.
 Abstract
